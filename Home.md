@@ -1,4 +1,6 @@
-欢迎查看Slvi的Wiki。
+#欢迎查看Slvi的Wiki。
+
+[在线预览](https://colmugx.github.io/PersonalBlog)
 
 其实原名叫Nivi（有想法把名字改回去），因为是PS游戏《尼尔》系列的UX想到的，不过还是比较简约的想法。
 
