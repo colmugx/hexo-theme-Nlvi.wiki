@@ -1,4 +1,4 @@
-# 欢迎查看Slvi的Wiki。
+## 欢迎查看Slvi的Wiki。
 
 [在线预览](https://colmugx.github.io/PersonalBlog)
 
