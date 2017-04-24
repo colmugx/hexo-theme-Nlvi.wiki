@@ -31,5 +31,5 @@
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
-theme: Slvi
+theme: Nlvi
 ```
