@@ -17,7 +17,7 @@
 
 ## 下载 Download
 
-1. `git clone theme-rousy https://github.com/ColMugX/hexo-theme-Rousy.git`
+1. `git clone theme/Nlvi https://github.com/ColMugX/hexo-theme-Nlvi.git`
 
 2.  `Download ZIP`
 
