@@ -7,6 +7,10 @@
 - 版权说明，协议自定义
 - 可定制范围大
 
+- Use animation library(light) [Syuanpi.css](https://colmugx.github.io/Syuanpi.css)
+- You can disable animation
+- Lightbox (instead Fancybox)
+- Custom
 
 ## 语言 Language
 
