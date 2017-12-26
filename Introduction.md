@@ -7,6 +7,8 @@
 - 版权说明，协议自定义
 - 可定制范围大
 
+<br>
+
 - Use animation library(light) [Syuanpi.css](https://colmugx.github.io/Syuanpi.css)
 - You can disable animation
 - Lightbox (instead Fancybox)
