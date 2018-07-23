@@ -10,4 +10,10 @@
 
 ## Thank you for reading Nlvi Wiki.
 
-click star to Nlvi if you like and I hope, thanks.
+give Nlvi a star if you like, and I hope, thanks.
+
+No wiki for English version at the moment, so sorry about that.
+
+## ウィキを読むはありがとう。
+
+すみません、日本語のウィキはありません。
