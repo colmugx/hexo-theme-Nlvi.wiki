@@ -16,4 +16,4 @@ No wiki for English version at the moment, so sorry about that.
 
 ## ウィキを読むはありがとう。
 
-すみません、日本語のウィキはありません。
+すみません、現在は日本語のウィキはありません。
